@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArtStar | Shopping Cart</title>
+    <link rel="stylesheet" href="Cart.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>🎨 ArtStar</h2>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Products.html">Products</a></li>
+            <li><a href="Cart.html">Cart</a></li>
+        </ul>
+    </nav>
+
+    <!-- Header -->
+    <header>
+        <h1>🛒 Shopping Cart</h1>
+        <p>Your Selected Art Supplies</p>
+    </header>
+
+    <!-- Sticky Title -->
+    <h2 class="sticky-title">Items in Your Cart</h2>
+
+    <!-- Cart Table -->
+    <table id="cartTable">
+        <thead>
+            <tr>
+                <th>Product</th>
+                <th>Price</th>
+                <th>Quantity</th>
+                <th>Subtotal</th>
+            </tr>
+        </thead>
+
+        <tbody id="cartBody">
+            <!-- JavaScript will insert products here -->
+        </tbody>
+    </table>
+
+    <!-- Coupon -->
+    <section class="coupon">
+        <h3>🎟 Apply Coupon</h3>
+
+        <input
+            type="text"
+            id="coupon"
+            placeholder="Enter Coupon Code">
+
+        <button>Apply</button>
+    </section>
+
+    <!-- Summary -->
+    <section class="summary">
+
+        <h2>Total Amount</h2>
+
+        <h3 id="totalPrice">₹0</h3>
+
+        <p>🚚 Free Delivery</p>
+
+        <p>Estimated Delivery: 2-3 Days</p>
+
+    </section>
+
+    <!-- Buttons -->
+    <div class="buttons">
+
+        <a href="Checkout.html" class="checkout-btn">
+            💳 Proceed to Checkout
+        </a>
+
+        <a href="Products.html" class="continue-btn">
+            🛍 Continue Shopping
+        </a>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>&copy; 2026 ArtStar</p>
+
+        <p>📞 +91 9876543210</p>
+
+        <p>📧 support@artstar.com</p>
+
+    </footer>
+
+    <!-- Back to Top -->
+    <a href="#" class="top-btn">⬆</a>
+
+    <script src="Cart.js"></script>
+
+</body>
+</html>

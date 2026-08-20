@@ -1,0 +1,58 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f5f0ff;
+}
+
+header{
+    background:slategray;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.success{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.icon{
+    font-size:100px;
+}
+
+.success h1{
+    margin:20px 0;
+    color:green;
+}
+
+.success p{
+    font-size:20px;
+    color:#555;
+}
+
+.success h3{
+    margin:25px 0;
+}
+
+.success span{
+    color:#6a0dad;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    background:#6a5acd;
+    color:white;
+    padding:15px 30px;
+    border-radius:30px;
+    text-decoration:none;
+}
+
+.btn:hover{
+    background:#483d8b;
+}
